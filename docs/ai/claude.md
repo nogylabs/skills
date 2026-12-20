@@ -14,6 +14,8 @@ Or copy `skills/nogy/` to `.claude/skills/nogy/` in your project. Use `~/.claude
 
 Add this to `.mcp.json` in the project, keeping any servers already there:
 
+**Replace `demo.nogy.cloud` with your own NoGy address.** Keep `/mcp` at the end. The demo is shared and wiped daily. If you don't know your address, ask your NoGy administrator.
+
 ```json
 {
   "mcpServers": {
@@ -26,7 +28,7 @@ Add this to `.mcp.json` in the project, keeping any servers already there:
 }
 ```
 
-This example uses the public demo. Replace the address with your own NoGy address followed by `/mcp`. Set `NOGY_TOKEN` to your Personal Access Token before starting Claude Code. The file holds only the variable name, so it is safe to share.
+Set `NOGY_TOKEN` to your Personal Access Token before starting Claude Code. The file holds only the variable name, so it is safe to share.
 
 Check with `/mcp`, then ask: **"Use the nogy skill and list my workspaces."**
 

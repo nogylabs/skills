@@ -44,7 +44,7 @@ The token gives the assistant the same access as the user. If a token appears in
 
 ## 4. Configure the client
 
-Offer to add the configuration and wait for a yes. Keep existing servers and write only the variable name, never the token. These examples use the public demo. Replace the address with the one you checked.
+Offer to add the configuration and wait for a yes. Keep existing servers and write only the variable name, never the token. **Replace `demo.nogy.cloud` with the user's own address, the one you checked.** It is only an example. Use the demo only if the user asks for it.
 
 **Cursor** · `~/.cursor/mcp.json`
 
