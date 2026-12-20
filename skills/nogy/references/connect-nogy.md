@@ -16,22 +16,21 @@ Looking at the client's MCP configuration can show whether NoGy is configured bu
 
 ## 2. Ask for the address
 
-Ask one question: **"What address do you open NoGy at in your browser?"** Work out the MCP address from the answer. Ignore anything after the host.
+Ask one question: **"What address do you open NoGy at in your browser?"** The MCP server belongs to their NoGy instance, so the address is normally the same host followed by `/mcp`. Ignore anything else after the host.
 
 | NoGy address | MCP address to check |
 | --- | --- |
-| `http://localhost:3000` | `http://localhost:3100/mcp` |
 | `https://demo.nogy.cloud` | `https://demo.nogy.cloud/mcp` |
 | `https://nogy.example.com` | `https://nogy.example.com/mcp` |
 | An address already ending in `/mcp` | Use it as given |
 
-If you can make web requests, check the address before any token is used. Add `/health` to the MCP address, for example `https://nogy.example.com/mcp/health`. It needs no token and returns `{"ok":true}`. `/ready` also confirms that NoGy itself is reachable. If you cannot make requests, ask the user to open the health address in a browser.
+If you can make web requests, check the address before any token is used. Add `/health` to the MCP address, for example `https://demo.nogy.cloud/mcp/health`. It needs no token and returns `{"ok":true}`. `/ready` also confirms that NoGy itself is reachable. If you cannot make requests, ask the user to open the health address in a browser.
 
 A web page or a 404 means this is not the MCP address. Some installations use a separate host, such as `https://acme.mcp.example.com/mcp`. Ask the NoGy administrator for it. Do not guess other hosts.
 
-Use `https` for anything other than localhost.
+Always use `https`. If the user runs NoGy on their own computer, follow the [official guide](https://github.com/nogylabs/nogy/blob/main/docs/mcp.md) for the address.
 
-**No NoGy yet?** Point to the [quick start](https://github.com/nogylabs/nogy/blob/main/docs/quick-start.md) to run it locally, or the public demo at `https://demo.nogy.cloud`. The demo is shared and wiped daily, so it is not for real work.
+**No NoGy yet?** Point to the [quick start](https://github.com/nogylabs/nogy/blob/main/docs/quick-start.md) to install one, or the public demo at `https://demo.nogy.cloud`. The demo is shared and wiped daily, so it is not for real work.
 
 ## 3. Create a token
 
@@ -45,7 +44,7 @@ The token gives the assistant the same access as the user. If a token appears in
 
 ## 4. Configure the client
 
-Offer to add the configuration and wait for a yes. Keep existing servers and write only the variable name, never the token. Replace the address with the one you checked.
+Offer to add the configuration and wait for a yes. Keep existing servers and write only the variable name, never the token. These examples use the public demo. Replace the address with the one you checked.
 
 **Cursor** · `~/.cursor/mcp.json`
 
@@ -54,7 +53,7 @@ Offer to add the configuration and wait for a yes. Keep existing servers and wri
   "mcpServers": {
     "nogy": {
       "transport": "streamable_http",
-      "url": "https://nogy.example.com/mcp",
+      "url": "https://demo.nogy.cloud/mcp",
       "headers": { "Authorization": "Bearer ${env:NOGY_TOKEN}" }
     }
   }
@@ -68,7 +67,7 @@ Offer to add the configuration and wait for a yes. Keep existing servers and wri
   "mcpServers": {
     "nogy": {
       "type": "http",
-      "url": "https://nogy.example.com/mcp",
+      "url": "https://demo.nogy.cloud/mcp",
       "headers": { "Authorization": "Bearer ${NOGY_TOKEN}" }
     }
   }
@@ -79,13 +78,13 @@ Offer to add the configuration and wait for a yes. Keep existing servers and wri
 
 ```toml
 [mcp_servers.nogy]
-url = "https://nogy.example.com/mcp"
+url = "https://demo.nogy.cloud/mcp"
 bearer_token_env_var = "NOGY_TOKEN"
 ```
 
 An app opened from the desktop may not see variables set in a terminal profile. If access fails with 401, the user can start the app from that terminal or put the token in their private user settings.
 
-**ChatGPT and clients without headers.** NoGy accepts the token in the address, as `https://nogy.example.com/mcp?pat=<token>`. Addresses can end up in logs and history, so use this only when headers are not supported. The user enters it in the client's connector settings, never in chat. A localhost address is not reachable from a web-based assistant.
+**ChatGPT and clients without headers.** NoGy accepts the token in the address, as `https://demo.nogy.cloud/mcp?pat=<token>`. Addresses can end up in logs and history, so use this only when headers are not supported. The user enters it in the client's connector settings, never in chat. A web-based assistant can only reach an instance that is available on the internet.
 
 ## 5. Confirm
 

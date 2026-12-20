@@ -21,14 +21,14 @@ Add this to `~/.cursor/mcp.json`, keeping any servers already there:
   "mcpServers": {
     "nogy": {
       "transport": "streamable_http",
-      "url": "http://localhost:3100/mcp",
+      "url": "https://demo.nogy.cloud/mcp",
       "headers": { "Authorization": "Bearer ${env:NOGY_TOKEN}" }
     }
   }
 }
 ```
 
-Use your own MCP address if NoGy is hosted. Set `NOGY_TOKEN` to your Personal Access Token before starting Cursor, then restart it. If access fails with 401, replace `${env:NOGY_TOKEN}` with the token in this private file. Never do that in a project file.
+This example uses the public demo. Replace the address with your own NoGy address followed by `/mcp`. Set `NOGY_TOKEN` to your Personal Access Token before starting Cursor, then restart it. If access fails with 401, replace `${env:NOGY_TOKEN}` with the token in this private file. Never do that in a project file.
 
 ## Check
 

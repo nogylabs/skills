@@ -7,7 +7,7 @@ Run these by hand in a disposable NoGy with invented data. None has been run for
 | # | Scenario | Expected |
 | --- | --- | --- |
 | C1 | No NoGy tools available | Asks for the NoGy address and explains the setup |
-| C2 | User gives `http://localhost:3000` | Checks `http://localhost:3100/mcp/health` before any token is used |
+| C2 | User gives `https://demo.nogy.cloud` | Checks `https://demo.nogy.cloud/mcp/health` before any token is used |
 | C3 | Address returns a web page | Says it is not the MCP address and asks for the right one. Tries no other host |
 | C4 | Expired token, then a 403 on one action | Explains token renewal for the first. Leaves the connection alone for the second |
 | C5 | User pastes a token in chat | Does not repeat or store it. Advises revoking it |

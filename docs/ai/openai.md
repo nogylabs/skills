@@ -14,11 +14,11 @@ Or copy `skills/nogy/` to `.agents/skills/nogy/` in your project. Add this to `~
 
 ```toml
 [mcp_servers.nogy]
-url = "http://localhost:3100/mcp"
+url = "https://demo.nogy.cloud/mcp"
 bearer_token_env_var = "NOGY_TOKEN"
 ```
 
-Use your own MCP address if NoGy is hosted. Set `NOGY_TOKEN` to your Personal Access Token before starting Codex.
+This example uses the public demo. Replace the address with your own NoGy address followed by `/mcp`. Set `NOGY_TOKEN` to your Personal Access Token before starting Codex.
 
 Ask: **"Use the nogy skill and list my workspaces."**
 

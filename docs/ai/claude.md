@@ -19,14 +19,14 @@ Add this to `.mcp.json` in the project, keeping any servers already there:
   "mcpServers": {
     "nogy": {
       "type": "http",
-      "url": "http://localhost:3100/mcp",
+      "url": "https://demo.nogy.cloud/mcp",
       "headers": { "Authorization": "Bearer ${NOGY_TOKEN}" }
     }
   }
 }
 ```
 
-Use your own MCP address if NoGy is hosted. Set `NOGY_TOKEN` to your Personal Access Token before starting Claude Code. The file holds only the variable name, so it is safe to share.
+This example uses the public demo. Replace the address with your own NoGy address followed by `/mcp`. Set `NOGY_TOKEN` to your Personal Access Token before starting Claude Code. The file holds only the variable name, so it is safe to share.
 
 Check with `/mcp`, then ask: **"Use the nogy skill and list my workspaces."**
 
