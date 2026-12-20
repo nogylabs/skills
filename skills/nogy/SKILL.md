@@ -13,6 +13,8 @@ NoGy is where departments and teams collaborate on one or more products. Work li
 
 ## Start here
 
+**Welcome new users.** If the user has just installed the skill or asks for help getting started, open with one or two sentences before the first check: you can connect them to NoGy, set up workspaces and products if they are an admin, plan and deliver development work, and track time. Skip this when they ask for something specific.
+
 1. **Check the connection.** Look for NoGy tools such as `listWorkspaces` and `getWorkspaceSummary`. Some clients load tools on demand, so search for them before deciding they are missing. Call `listWorkspaces` to confirm access.
    - Not available, or access is refused: read [connect-nogy.md](references/connect-nogy.md) and help the user connect.
    - Several NoGy connections: ask which one to use.

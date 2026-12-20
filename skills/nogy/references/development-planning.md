@@ -7,7 +7,7 @@ Use this only after confirming the type is `DEVELOPMENT`. Planning never starts 
 | Activity | Document | Template | Wiki parent |
 | --- | --- | --- | --- |
 | Feature | High-level architecture | [feature-architecture.md](../assets/feature-architecture.md) | `Features`, or the page the user chose |
-| Story or Task | Technical architecture | [story-or-task-architecture.md](../assets/story-or-task-architecture.md) | The Feature's page |
+| Story or Task | Technical architecture | [story-or-task-architecture.md](../assets/story-or-task-architecture.md) | The Feature's page. Without a Feature, `Features` or the page the user chose |
 | Sub-task or Agent Task | Implementation plan | [implementation-plan.md](../assets/implementation-plan.md) | The Story or Task's page |
 
 Link each document to its activity with the `documents` relation. See the [company portal example](../assets/company-portal-example.md). The names here are the defaults. Use the types and parents in the workspace's hierarchy schema.
