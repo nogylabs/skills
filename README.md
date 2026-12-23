@@ -1,8 +1,17 @@
-# NoGy skills
+[![Nogy](https://raw.githubusercontent.com/nogylabs/nogy/main/docs/assets/nogy-banner.gif)](https://github.com/nogylabs/nogy)
 
-Official skills that teach AI assistants to work with [NoGy](https://github.com/nogylabs/nogy), the collaboration platform where teams plan work, write documentation and track time.
+# Nogy Skills
 
-There is one skill, `nogy`. Install it once and use it in every workspace.
+[![Install with Docker Compose](https://img.shields.io/badge/install-Docker_Compose-1672C4?logo=docker&logoColor=white)](https://github.com/nogylabs/nogy#quick-start)
+[![Skill status: draft](https://img.shields.io/badge/skill-draft-946200)](#status)
+[![MIT license](https://img.shields.io/badge/license-MIT-7058A3)](LICENSE)
+[![Last commit](https://img.shields.io/github/last-commit/nogylabs/skills)](https://github.com/nogylabs/skills/commits/main/)
+
+The `nogy` skill teaches an AI assistant how to connect to Nogy, help set up a workspace and track time. The skill consists of Markdown instructions and needs no build step.
+
+**[Install Nogy Community Edition with Docker Compose →](https://github.com/nogylabs/nogy#quick-start)**
+
+If you already have a Nogy instance, go straight to [installing the skill](#install). The prebuilt stack includes the MCP server. Install the skill separately in your assistant.
 
 ## What it does
 
